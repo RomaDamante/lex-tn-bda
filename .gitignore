@@ -1,0 +1,20 @@
+# Secrets (mot de passe de la base, etc.)
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Frontend
+node_modules/
+dist/
+
+# Modèles d'IA téléchargés / caches
+.cache/
+models_cache/
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
